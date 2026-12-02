@@ -19,9 +19,9 @@ work: Work
 contact: Contact
 
 ## hero
-eyebrow: Learning Platforms · Content & Curriculum · Product
+eyebrow: Live Facilitation · Learning Platforms · Content & Curriculum
 heading: Twenty years teaching people to *think creatively* — first in person, now at *platform scale*.
-sub: At Apple, Matthew grew an internal learning platform across dozens of teams, holding the line on real substance and measuring whether people actually got better. Now he's exploring the intersection of AI and learning.
+sub: At Apple, Matthew grew an internal learning platform from 5 teams to 145 and 180,000+ users — running the live sessions, office hours, and provider community that kept it human at scale. He's spent most of his career teaching people to get comfortable with technology that makes them a little nervous, and lately he's exploring what AI can do for that same work.
 cta: See his work
 
 ## about
@@ -29,21 +29,23 @@ label: About
 photo_alt: Matthew Anderson
 bio: Matthew is a learning leader with a decade turning technical and creative subject matter into platforms and content systems that actually teach. His roots are in product management, arts & culture, and direct instruction — which means he approaches the work the way a craftsperson approaches production: with real editorial taste, a bias for measurement, and a refusal to accept engagement as a proxy for learning.
 
-He learned to lead the direct way first: running a Starbucks store with a team that reported to him, then a market-level role teaching Lean Thinking to store leaders who didn't. Over the past decade he's grown and set the content standards for a learning platform spanning hundreds of teams and reaching 100,000+ learners worldwide — none of which report to him, leadership by influence rather than authority. He coached instructional designers away from click-through courseware and toward learning grounded in adult learning theory, and built the feedback systems that prove whether it worked. Alongside that, he's curated international art exhibitions and run a two-year museum partnership teaching creative technology to the public. Now he's experimenting at the intersection of AI and learning with Claude — an adaptive tutor and an interactive portfolio — putting those same standards into systems that scale past what any team could produce by hand.
+He learned to lead the direct way first: running a Starbucks store with a team that reported to him, then a market-level role teaching Lean Thinking to store leaders who didn't. Between those two chapters came a decade teaching paying customers live at Apple Retail — photography, video, music production, and code, for audiences walking in off the street as well as senior leaders and partner organizations like the Seattle Seahawks. He ran the highest-attended Today at Apple sessions in the company, held a top global attendance ranking in FY19, and kept Net Promoter Score above 90% the whole way through. Over the past decade he's grown and set the content standards for a learning platform spanning 145 teams and reaching 180,000+ learners worldwide — none of which report to him, leadership by influence rather than authority. He coached instructional designers away from click-through courseware and toward learning grounded in adult learning theory, and built the feedback systems that prove whether it worked. Alongside that, he's curated international art exhibitions and run a two-year museum partnership teaching creative technology to the public. Now he's experimenting at the intersection of AI and learning with Claude — an adaptive tutor and an interactive portfolio — putting those same standards into systems that scale past what any team could produce by hand.
 
 That platform work carries real product scope, too: he writes acceptance criteria and refines backlog tickets, has run the planning and refinement sessions that came with a distributed org's shift to Agile, and led a third-party content-integration effort end to end — design through legal and privacy review to launch. He's also led the strategy behind a data-layer and LMS migration, aligning stakeholders across teams toward consolidating learning data into a single enterprise data warehouse. That data-and-analytics thread is a genuine throughline, not a new pitch — it's why he's now also targeting Senior/Staff Product Manager roles at learning- and HR-tech platforms, alongside curriculum and platform leadership titles.
 
 Based in San Francisco. B.A. Integrated Social Sciences from the University of Washington, with a minor in Art History and coursework in Communications, Computer Science, and Mixed Media Studio Arts, plus fine art and design studies at Western Washington University. Kirkpatrick Bronze Level certified, 2025.
 
 ## skills
+### Live Facilitation & Customer Education
+desc: Live and virtual facilitation for large audiences, teaching technical and creative skills to nervous first-timers and senior leaders alike, running recurring education series and office hours, training new facilitators, Net Promoter Score consistently above 90%
 ### Learning Platforms & Product
-desc: Multi-surface platform strategy (iOS · macOS · web), roadmapping, product discovery, platform evaluation, acceptance criteria & backlog authoring, cross-functional delivery across a distributed org, self-serve enablement across hundreds of teams, adoption metrics
+desc: Multi-surface platform strategy (iOS · macOS · web), roadmapping, product discovery, platform evaluation, acceptance criteria & backlog authoring, cross-functional delivery across a distributed org, self-serve enablement across 145 teams, adoption metrics
 ### Content & Curriculum
 desc: Instructional design, curriculum architecture, quality standards, multi-format production (written, video, interactive), editorial judgment, coaching teams toward substance over engagement
 ### Learning Science
 desc: Adult learning theory (Freire, ADDIE), Kirkpatrick evaluation, learning measurement & instrumentation, SCORM · xAPI
 ### Leadership & Measurement
-desc: Leading through influence across non-reporting teams, coaching content creators and instructional designers, direct people management, dashboard design & ownership (Tableau), adoption analytics, executive communication
+desc: Leading through influence across non-reporting teams, coaching content creators and instructional designers, direct people management, dashboard design & ownership (Tableau, Sigma, SQL), adoption analytics, executive communication, daily AI-assisted workflows with Claude Code
 
 ## filters
 all: Take a look around — platform strategy, product systems, weekend AI experiments, and the personal curiosity behind all of it.
@@ -103,15 +105,15 @@ more: All of the copy here lives in a single file, content.md, in a tiny key:val
 
 The design decision that matters most is the failure mode. After the build fills the template, it scans the output for any token it failed to replace — the fingerprint of a typo in the content or the template — and if it finds one, it prints the exact list and refuses to build. That was the deliberate middle path: not a heavyweight CMS, not a "just don't typo it" honor system, but a lightweight pipeline with a loud quality gate. It's the same instinct as the content standards and measurement systems elsewhere on this page, scaled down to a personal site — if content is going to be edited safely, by other people or by future Matthew, the system has to catch mistakes before readers do.
 stat: One markdown file · Zero build dependencies · Fails loud by design
-### Content Standards for a Platform Spanning Hundreds of Teams
+### Content Standards for a Platform Spanning 145 Teams
 category: product
 tags: Product, Content
 image: learning-platform.png
-desc: Set and defended the quality bar for Apple's internal learning platform — hundreds of distinct teams producing their own learning. Defined what "great" meant precisely enough that teams could hit it without him in the room, and coached instructional designers away from click-through, compliance-style courseware toward learning grounded in adult learning theory.
+desc: Set and defended the quality bar for Apple's internal learning platform — 145 distinct teams producing their own learning. Defined what "great" meant precisely enough that teams could hit it without him in the room, and coached instructional designers away from click-through, compliance-style courseware toward learning grounded in adult learning theory.
 more: The standard wasn't a style guide — it was a small set of testable questions any team could ask before publishing, like whether the content respects the learner's time and whether anyone could actually measure if it worked. Teams that could answer those honestly got out of his way; teams that couldn't got coaching, not a rejection. That's the difference between governing quality and just gatekeeping it.
 
 Some of that coaching went past editorial notes and into the tools themselves — a multi-session training series he ran taught instructional designers custom CSS and HTML so they could shape content design directly, not just prose. It's the kind of feedback that earned him a reputation for pursuing "product excellence without overcomplicating user flows," and for giving notes — fearlessly, by one colleague's account — that made the work better even when they weren't easy to hear.
-stat: Hundreds of teams · Quality bar defined, not just enforced
+stat: 145 teams · Quality bar defined, not just enforced
 ### Distributed Authoring & Quality Governance
 category: product
 tags: Product
@@ -189,7 +191,7 @@ course_intro: Same discipline, pointed at the AI projects themselves. Adaptive T
 ## contact
 label: Contact
 heading: Let's talk
-sub: Matthew is open to conversations about learning platform strategy, content & curriculum leadership, and Senior/Staff Product Manager roles at learning- and HR-tech platforms — especially roles at the intersection of teaching craft, product systems, and AI. Whether you have a role in mind or just want to connect — his inbox is open.
+sub: Matthew is open to conversations about learning platform strategy, customer and content education, live facilitation at scale, and Senior/Staff Product Manager roles at learning- and HR-tech platforms — especially roles where helping people get comfortable with new technology is the actual job. Whether you have a role in mind or just want to connect — his inbox is open.
 button: Say hello
 email: matthewsfo@gmail.com
 
