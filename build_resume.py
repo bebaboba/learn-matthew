@@ -73,7 +73,7 @@ EXPERIENCE = [
     },
     {
         "title": "Creative Pro / Lead Creative",
-        "org": "Apple — Retail, San Francisco, CA",
+        "org": "Apple — Retail, Seattle, WA",
         "dates": "2012 – 2022",
         "intro": (
             "Face-of-Apple educator across formats and audiences — the foundation of a conviction "
@@ -92,7 +92,7 @@ EXPERIENCE = [
         "intro": None,
         "bullets": [
             (None, "Designed and delivered multi-unit training curriculum across a regional market — building materials adopted market-wide and measuring outcomes against operational KPIs."),
-            (None, "As Store Leader: led a team of 25+ and owned full P&L. Early, formal people-leadership foundation."),
+            (None, "As Store Leader: led a team of 20+ and owned full P&L. Early, formal people-leadership foundation."),
             (None, "Drove Lean Thinking adoption across the Portland and Seattle markets, and learned firsthand the tension between pride in your work and standardizing it. It's a balance I still think about anytime I'm trying to scale quality."),
         ],
     },
